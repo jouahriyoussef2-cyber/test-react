@@ -7,7 +7,7 @@ function ArticlesDetail(){
     const [articleTitle,setarticleTitle] = useState("");
 
     useEffect(()=>{
-    const verifertitre=setTimeout(()=>{
+    setTimeout(()=>{
         if(id==='1'){
             setarticleTitle("Titre du premier article")
         }else{
