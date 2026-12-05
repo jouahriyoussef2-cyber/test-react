@@ -9,6 +9,8 @@ import Articles from './Articles';
 function App() {
   return (
     <div className="App">
+      <h1> mon application React</h1>
+      <p>Mon application est déployée avec Vercel !</p>
       <Navbar />
       <Routes>
         <Route path="/" element={<app />} />
